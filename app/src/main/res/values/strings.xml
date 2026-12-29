@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Playerok</string>
+    <string name="open_site">Открыть сайт</string>
+    <string name="no_browser">Не найден браузер. Установите Google Chrome и попробуйте снова.</string>
+</resources>
